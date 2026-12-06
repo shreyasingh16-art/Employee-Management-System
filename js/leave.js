@@ -158,7 +158,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
         try {
             const response = await fetch(
-                `http://localhost:8080/api/leaves/${id}/status`,
+                `https://emplyra-backend.onrender.com/api/leaves/${id}/status`,
                 {
                     method: "PATCH",
                     headers: {
